@@ -51,10 +51,7 @@
         owner : "user_123" , 
         title : "title" , 
         contents : ""  ,
-        imageURL : [ 
-            { imageURL : "aws_s3_iamge.png"} , { imageURL : "aws_s3_iamge.png"} , { imageURL : "aws_s3_iamge.png"} 
-        ] 
-        // or imageURL : "aws_s3_image.png"
+        imageURL : "aws_s3_image.png"
     } , 
     // Single Form 
     { ... } , 
