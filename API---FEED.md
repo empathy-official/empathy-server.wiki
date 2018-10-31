@@ -71,8 +71,8 @@
 ## #4 관광정보 
 ##### 참고로 이미지가 없는 item 들은 요청 당시 제외한다. 
 ### Additioanl Param
-- mapx
-- mapy
+- mapX
+- mapY
 - type
 - dist
 
